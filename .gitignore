@@ -1,0 +1,33 @@
+# Gradle / Loom
+.gradle/
+build/
+out/
+gradle-app.setting
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# Minecraft runtime & user secrets (NEVER commit!)
+run/
+config/
+logs/
+crash-reports/
+*tokens*.properties
+spotify-lyrics*.properties
+*.env
+.env*
+
+# Compiled jars & OS junk
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+*.log
+.DS_Store
+Thumbs.db

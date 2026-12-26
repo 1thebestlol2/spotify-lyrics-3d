@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "spotify-lyrics",
+  "version": "${version}",
+  "name": "Spotify Lyrics",
+  "description": "Displays dynamic 3D Spotify lyrics floating beside the player in world space.",
+  "authors": ["GoldenFlowerSMP"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/spotify-lyrics/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.goldenflower.spotifylyrics.client.SpotifyLyricsClient"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "minecraft": "26.3",
+    "java": ">=25"
+  }
+}
